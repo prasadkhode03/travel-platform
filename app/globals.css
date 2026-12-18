@@ -1,0 +1,24 @@
+/* stylelint-disable-next-line at-rule-no-unknown */
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: 'Sora', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  --color-brand-navy: #0F1B2D;
+  --color-brand-teal: #0E7C86;
+  --color-brand-gold: #D4AF37;
+  --color-brand-sand: #F9F8F6;
+}
+
+body {
+  background-color: var(--color-brand-sand);
+  color: var(--color-brand-navy);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
